@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "doctorbin | خدمات پرستاری در منزل",
+  "short_name": "doctorbin",
+  "description": "خدمات پرستاری، تزریقات و سرم‌تراپی در منزل در تهران",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfdfc",
+  "theme_color": "#17617a",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

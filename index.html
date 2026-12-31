@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17617a">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="description" content="ارائه خدمات پرستاری و مراقبت در منزل، تزریقات و سرم‌تراپی با هماهنگی قبلی.">
+  <title>doctorbin | خدمات پرستاری در منزل</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+    :root{--ink:#17333b;--muted:#60767b;--teal:#17617a;--mint:#eaf2f7;--gold:#e5ad55;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:"Vazirmatn",Tahoma,sans-serif;color:var(--ink);background:#fbfdfc;line-height:1.9}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:#ffffffeb;position:sticky;top:0;z-index:5;border-bottom:1px solid #e8efed;backdrop-filter:blur(12px)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem}
+    .logo{width:42px;height:42px;border-radius:14px;background:var(--teal);color:white;display:grid;place-items:center;font-size:1.5rem}
+    nav{display:flex;gap:24px;color:var(--muted);font-size:.92rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border-radius:12px;background:var(--teal);color:white;font-weight:700;border:0;cursor:pointer;font:inherit}
+    .btn.light{background:white;color:var(--teal);border:1px solid #cce5e0}
+    .hero{padding:76px 0 64px;background:radial-gradient(circle at 12% 20%,#dff4ef 0,transparent 28%),linear-gradient(120deg,#f3fbf8,#f9fcfb)}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px}
+    .eyebrow{display:inline-block;background:#dff2ed;color:var(--teal);padding:5px 13px;border-radius:99px;font-size:.84rem;font-weight:700}
+    h1{font-size:clamp(2rem,4.5vw,3.55rem);line-height:1.45;margin:18px 0 12px;letter-spacing:-1px}
+    .hero p{color:var(--muted);font-size:1.05rem;max-width:590px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .visual{min-height:360px;border-radius:30px;background:linear-gradient(145deg,#d9e8ef,#f4f8fb);position:relative;display:grid;place-items:center;overflow:hidden}
+    .visual:before,.visual:after{content:"";position:absolute;border:1px solid #ffffffa8;border-radius:50%;width:270px;height:270px}
+    .visual:after{width:360px;height:360px}
+    .medical-card{z-index:1;background:white;border-radius:24px;padding:28px;width:min(290px,78%);box-shadow:0 20px 55px #1a5d4c20;text-align:center}
+    .medical-icon{font-size:4rem;color:var(--teal);line-height:1.4}.medical-card strong{display:block;font-size:1.2rem}.medical-card small{color:var(--muted)}
+    section{padding:68px 0}.section-head{text-align:center;margin-bottom:32px}.section-head h2{font-size:1.9rem;margin:0 0 5px}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border:1px solid #e8efed;border-radius:20px;padding:24px;box-shadow:0 8px 28px #17333b08}
+    .card .ico{width:52px;height:52px;display:grid;place-items:center;border-radius:16px;background:var(--mint);font-size:1.6rem;margin-bottom:12px}
+    .card h3{margin:5px 0;font-size:1.1rem}.card p{color:var(--muted);font-size:.93rem;margin:5px 0 0}
+    .note{background:#fff8eb;border:1px solid #f4e4c4;padding:16px 18px;border-radius:14px;color:#6b542d;margin-top:24px;font-size:.9rem}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
+    .step{padding:22px;border-radius:18px;background:var(--mint)}.step b{display:block;color:var(--teal);font-size:1.05rem;margin-bottom:5px}
+    .contact{background:#143c43;color:white}.contact .section-head p{color:#c6d9d7}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+    .contact-box{background:#ffffff12;border:1px solid #ffffff24;border-radius:20px;padding:24px}
+    .contact-box p{color:#d2e3e1}.contact-details{display:grid;gap:12px;margin-top:20px}.contact-details div{background:#ffffff12;padding:10px 14px;border-radius:12px}
+    form{display:grid;gap:12px}input,select,textarea{width:100%;border:1px solid #d5e5e1;border-radius:11px;padding:12px 13px;font:inherit;background:white;color:var(--ink)}textarea{min-height:100px;resize:vertical}
+    form .btn{width:100%;background:var(--gold);color:#25383a}
+    footer{background:#102f35;color:#b8cfcc;text-align:center;padding:18px;font-size:.84rem}
+    .fine{font-size:.82rem;color:#c5d8d5;margin-top:18px}
+    @media(max-width:760px){nav{display:none}.hero{padding:48px 0}.hero-grid,.contact-grid{grid-template-columns:1fr}.visual{min-height:270px}.cards,.steps{grid-template-columns:1fr}.section-head h2{font-size:1.55rem}section{padding:50px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span class="logo">✚</span><span>doctorbin</span></a>
+  <nav><a href="#services">خدمات</a><a href="#process">نحوه درخواست</a><a href="#contact">تماس با ما</a></nav>
+  <a class="btn" href="#contact">درخواست خدمات</a>
+</div></header>
+<main>
+  <section class="hero"><div class="wrap hero-grid">
+    <div><span class="eyebrow">مراقبت حرفه‌ای و لوکس در منزل</span>
+      <h1>خدمات پرستاری و مراقبت در منزل</h1>
+      <p>برای دریافت خدمات پرستاری، تزریقات و سرم‌تراپی در منزل، درخواست خود را ثبت کنید تا درباره شرایط، زمان مراجعه و هزینه با شما هماهنگ شود.</p>
+      <div class="actions"><a class="btn" href="#contact">ثبت درخواست</a><a class="btn light" href="#services">مشاهده خدمات</a></div>
+    </div>
+    <div class="visual"><div class="medical-card"><div class="medical-icon">✚</div><strong>همراه سلامت شما</strong><small>مراقبت با هماهنگی و توجه به نیاز بیمار</small></div></div>
+  </div></section>
+
+  <section id="services"><div class="wrap">
+    <div class="section-head"><h2>خدمات ما</h2><p>خدمات با ارزیابی اولیه و هماهنگی قبلی ارائه می‌شوند.</p></div>
+    <div class="cards">
+      <article class="card"><div class="ico">💧</div><h3>سرم‌تراپی در منزل</h3><p>انجام سرم‌تراپی طبق دستور پزشک و پس از بررسی شرایط بیمار توسط نیروی واجد صلاحیت.</p></article>
+      <article class="card"><div class="ico">💉</div><h3>تزریقات</h3><p>تزریقات تجویزشده با رعایت اصول بهداشتی و ایمنی، پس از هماهنگی و بررسی نسخه.</p></article>
+      <article class="card"><div class="ico">🩺</div><h3>خدمات پرستاری</h3><p>مراقبت و پایش وضعیت بیمار در منزل و راهنمایی برای هماهنگی خدمات موردنیاز.</p></article>
+      <article class="card"><div class="ico">🩹</div><h3>پانسمان و مراقبت زخم</h3><p>رسیدگی به زخم و تعویض پانسمان متناسب با دستور درمانی و وضعیت بیمار.</p></article>
+      <article class="card"><div class="ico">🧓</div><h3>مراقبت از سالمند</h3><p>همراهی در امور مراقبتی روزمره و کمک به حفظ آسایش و ایمنی سالمند در خانه.</p></article>
+      <article class="card"><div class="ico">🏡</div><h3>مراقبت پس از درمان</h3><p>پیگیری مراقبت‌های توصیه‌شده پس از ترخیص یا درمان، بر اساس برنامه تعیین‌شده.</p></article>
+    </div>
+    <div class="note">توجه: سرم‌تراپی و تزریقات فقط با دستور معتبر پزشک و توسط فرد دارای صلاحیت انجام می‌شود. این خدمات جایگزین اورژانس نیستند؛ در وضعیت اضطراری با اورژانس محل تماس بگیرید.</div>
+  </div></section>
+
+  <section id="process" style="background:#f1f8f5"><div class="wrap">
+    <div class="section-head"><h2>روند دریافت خدمات</h2><p>درخواست شما پس از دریافت اطلاعات اولیه بررسی می‌شود.</p></div>
+    <div class="steps">
+      <div class="step"><b>۱. ثبت درخواست</b><span>نوع خدمت، محدوده و زمان مناسب را اعلام کنید.</span></div>
+      <div class="step"><b>۲. هماهنگی و بررسی</b><span>برای بررسی نیاز بیمار و مدارک یا دستور پزشک با شما تماس گرفته می‌شود.</span></div>
+      <div class="step"><b>۳. مراجعه و ارائه خدمت</b><span>در صورت تأیید و امکان ارائه خدمت، زمان مراجعه هماهنگ خواهد شد.</span></div>
+    </div>
+  </div></section>
+
+  <section class="contact" id="contact"><div class="wrap">
+    <div class="section-head"><h2>درخواست خدمات و تماس</h2><p>برای هماهنگی، اطلاعات اولیه را ارسال کنید.</p></div>
+    <div class="contact-grid">
+      <div class="contact-box"><h3>با ما در ارتباط باشید</h3><p>شماره تماس و محدوده فعالیت را در این قسمت جایگزین کنید.</p>
+        <div class="contact-details"><div>☎️ تلفن: 09333251067</div><div>📍 محدوده فعالیت: تهران</div><div>🕒 ساعات پاسخگویی: [ساعات کاری]</div></div>
+        <p class="fine">لطفاً اطلاعات پزشکی حساس یا تصویر مدارک درمانی را در فرم عمومی ارسال نکنید.</p>
+      </div>
+      <div class="contact-box"><form id="requestForm">
+        <input id="name" placeholder="نام و نام خانوادگی" required>
+        <input id="phone" type="tel" placeholder="شماره تماس" required>
+        <select id="service" required><option value="">انتخاب خدمت</option><option>سرم‌تراپی</option><option>تزریقات</option><option>خدمات پرستاری</option><option>پانسمان و مراقبت زخم</option><option>مراقبت از سالمند</option><option>سایر موارد</option></select>
+        <input id="area" placeholder="شهر یا منطقه محل دریافت خدمت">
+        <textarea id="details" placeholder="توضیح کوتاه درباره درخواست (بدون اطلاعات پزشکی حساس)"></textarea>
+        <button class="btn" type="submit">ارسال درخواست در واتساپ</button>
+      </form></div>
+    </div>
+  </div></section>
+</main>
+<footer>© <span id="year"></span> doctorbin — تمامی حقوق محفوظ است.</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('requestForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const whatsapp = '989333251067'; // شماره واتساپ کسب‌وکار را با کد کشور جایگزین کنید.
+    const msg = `درخواست خدمات پرستاری%0Aنام: ${encodeURIComponent(document.getElementById('name').value)}%0Aتلفن: ${encodeURIComponent(document.getElementById('phone').value)}%0Aخدمت: ${encodeURIComponent(document.getElementById('service').value)}%0Aمنطقه: ${encodeURIComponent(document.getElementById('area').value)}%0Aتوضیحات: ${encodeURIComponent(document.getElementById('details').value)}`;
+    window.open(`https://wa.me/${whatsapp}?text=${msg}`, '_blank');
+  });
+</script>
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(err => console.log("SW:", err));
+    });
+  }
+</script>
+</body></html>
